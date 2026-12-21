@@ -1,6 +1,6 @@
-# 🎓 HIT Semester Resources
+# 🎓 HIT Semester Resources (CSE)
 
-This repository contains my semester-wise academic work completed during my B.Tech at Haldia Institute of Technology.
+This repository contains my semester-wise academic work completed during my B.Tech CSE at Haldia Institute of Technology.
 
 ## Purpose
 
